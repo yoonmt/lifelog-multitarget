@@ -1,0 +1,11 @@
+*
+!/data/
+!/src/
+!/README.md
+!/data/README.md
+!/requirements.txt
+!/.gitignore
+!/src/features.py
+!/src/train.py
+!/src/temporal.py
+!/src/postprocess_93.py
